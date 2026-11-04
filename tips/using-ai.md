@@ -89,6 +89,8 @@ The security of the MCP connection depends on how you deploy it:
 * **MCP server and AI agent on REMnux**: The MCP connection stays entirely local; however, unless you're using a local LLM, the REMnux VM or container will need internet access. If necessary, you can use network security measures to restrict outbound activity so the system can only communicate with the LLM provider.
 * **MCP server and AI agent on your workstation**: MCP traffic stays on your machine via Docker exec, travels over encrypted SSH to the VM, or uses HTTP with a bearer token for authentication. In this case, the REMnux VM or container doesn't need internet access. If using HTTP, generate a strong token (e.g., `openssl rand -hex 32`) and consider HTTPS via a reverse proxy if the network path between your AI tool and REMnux is untrusted.
 
+To see how each placement fits into an isolated lab, see [Designing a Malware Analysis Lab With REMnux](https://zeltser.com/malware-analysis-lab-remnux).
+
 ### Prompt Injection from Malware
 
 Malware samples can contain strings designed to manipulate AI assistants. The MCP server includes mitigations, but container and VM isolation, as well as the isolation of your system and your judgment are the primary defenses.

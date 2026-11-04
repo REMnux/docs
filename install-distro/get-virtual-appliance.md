@@ -230,3 +230,7 @@ For more details about keeping your REMnux environment current, so you benefit f
 ## Step 7: Take a Snapshot of the Virtual Machine <a href="#take-snapshot" id="take-snapshot"></a>
 
 Consider taking a snapshot of your REMnux virtual machine, so you can return it to a known good state if the need arises.
+
+## Step 8: Connect REMnux to Your Lab <a href="#connect-to-lab" id="connect-to-lab"></a>
+
+To analyze Windows malware, you'll typically connect REMnux and a Windows VM over an isolated host-only network. For guidance on setting up this lab, including where to run an AI agent and how to restrict internet access, see [Designing a Malware Analysis Lab With REMnux](https://zeltser.com/malware-analysis-lab-remnux).
