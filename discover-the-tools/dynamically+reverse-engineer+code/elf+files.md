@@ -1,5 +1,5 @@
 ---
-description: Dynamically Reverse-Engineer Code
+description: Debuggers and tracers on REMnux for running and observing Linux ELF malware, including GDB, edb, ltrace, and strace.
 ---
 
 # ELF Files

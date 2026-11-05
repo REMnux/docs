@@ -1,3 +1,7 @@
+---
+description: The people behind REMnux, including founder and maintainer Lenny Zeltser, contributors Corey Forman and Erik Kristensen, and the authors of its tools.
+---
+
 # People
 
 The following people are involved with the REMnux project in a significant capacity, in addition to members of the community who help test the distro, suggest tools, and help diagnose and correct issues.

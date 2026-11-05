@@ -1,3 +1,7 @@
+---
+description: Add the REMnux tools to an existing Ubuntu 24.04 system by running the REMnux installer in addon mode, without changing your desktop's look and feel.
+---
+
 # Add to an Existing System
 
 You can add REMnux to an existing system based on Ubuntu 24.04 by following instructions below. This configuration doesn't modify your system's look and feel, so you won't have the experience of the full REMnux environment. For the full experience, consider using the [REMnux virtual appliance](get-virtual-appliance.md) or [installing REMnux from scratch](install-from-scratch.md). On 64-bit ARM (arm64) systems, some tools are unavailable. To check a tool, look it up in [Discover the Tools](../discover-the-tools/examine+static+properties/).

@@ -1,5 +1,5 @@
 ---
-description: Discover the Tools
+description: Viewers and editors on REMnux for text, binary, and image files, including Visual Studio Code, wxHexEditor, VBinDiff, and ImageMagick.
 ---
 
 # View or Edit Files

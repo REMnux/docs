@@ -1,5 +1,5 @@
 ---
-description: Statically Analyze Code
+description: Tools on REMnux for detecting and unpacking packed malware, including UPX, Bytehist, binwalk, and ClamAV.
 ---
 
 # Unpacking

@@ -1,3 +1,7 @@
+---
+description: Steps to build and test a Debian package for a new REMnux tool with the remnux/package-builder Docker image, then submit it in a pull request.
+---
+
 # Contribute a Debian Package
 
 The following steps describe how you can build and locally test a Debian-based package for a new tool, in case you'd like to contribute it to REMnux. You can perform these steps on macOS, Linux, or Windows using Docker.

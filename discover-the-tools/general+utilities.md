@@ -1,5 +1,5 @@
 ---
-description: Discover the Tools
+description: General utilities on REMnux, including the REMnux installer, 7-Zip, Docker, Firefox, and restrict-egress for limiting outbound network access.
 ---
 
 # General Utilities

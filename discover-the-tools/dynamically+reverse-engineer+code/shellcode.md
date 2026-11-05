@@ -1,5 +1,5 @@
 ---
-description: Dynamically Reverse-Engineer Code
+description: Tools on REMnux for running and emulating shellcode, including scdbg, Speakeasy, Qiling, and shcode2exe for converting shellcode into an executable.
 ---
 
 # Shellcode

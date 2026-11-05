@@ -1,5 +1,5 @@
 ---
-description: Examine Static Properties
+description: GoReSym and Redress on REMnux for recovering symbols, types, and other metadata from compiled Go binaries, including stripped ones.
 ---
 
 # Go

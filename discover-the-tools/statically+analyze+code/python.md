@@ -1,5 +1,5 @@
 ---
-description: Statically Analyze Code
+description: Tools on REMnux for extracting and decompiling Python malware, including PyInstaller Extractor, pyinstxtractor-ng, Decompyle++, and uncompyle6.
 ---
 
 # Python

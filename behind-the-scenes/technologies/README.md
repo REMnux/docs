@@ -1,3 +1,7 @@
+---
+description: The technologies behind REMnux, including SaltStack state files, the REMnux installer, Debian packages, and the tools that build its website and docs.
+---
+
 # Technologies
 
 The major technologies that work together to make REMnux possible are:

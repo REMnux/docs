@@ -1,3 +1,7 @@
+---
+description: Launch a REMnux AMI on Amazon EC2 for Intel, AMD, or Graviton instances, sign in over SSH as the remnux user, and keep the instance up to date.
+---
+
 # Run REMnux on AWS
 
 To run REMnux on Amazon EC2, launch one of the REMnux Amazon Machine Images (AMIs). Each AMI has REMnux installed in cloud mode, which keeps SSH on.

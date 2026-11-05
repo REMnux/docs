@@ -1,5 +1,5 @@
 ---
-description: Discover the Tools
+description: Tools on REMnux for examining process activity and finding hidden processes, including ProcDOT, ProcmonMCP, Unhide, and sandfly-processdecloak.
 ---
 
 # Investigate System Interactions

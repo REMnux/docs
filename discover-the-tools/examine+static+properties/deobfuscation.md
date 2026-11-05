@@ -1,5 +1,5 @@
 ---
-description: Examine Static Properties
+description: Tools on REMnux for decoding obfuscated strings and data in malware, including CyberChef, FLOSS, XORSearch, and base64dump.py.
 ---
 
 # Deobfuscation

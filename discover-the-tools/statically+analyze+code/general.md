@@ -1,5 +1,5 @@
 ---
-description: Statically Analyze Code
+description: Disassemblers and decompilers on REMnux for reading malicious code without running it, including Ghidra, Cutter, radare2, and Vivisect.
 ---
 
 # General

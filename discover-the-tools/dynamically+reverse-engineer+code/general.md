@@ -1,5 +1,5 @@
 ---
-description: Dynamically Reverse-Engineer Code
+description: Tools on REMnux for running and debugging malicious code, including Frida, Wine, radare2, and x64dbg Automate for driving x64dbg on a Windows VM.
 ---
 
 # General

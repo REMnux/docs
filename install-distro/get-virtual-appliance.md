@@ -1,3 +1,7 @@
+---
+description: Download the REMnux virtual appliance for VMware, VirtualBox, Proxmox, or UTM, confirm its hash, import it, and connect the VM to your lab.
+---
+
 # Get the Virtual Appliance
 
 The easiest way to get the REMnux distro is to download the prebuilt REMnux virtual appliance, import it into your hypervisor, then [run the update command](keep-the-distro-up-to-date.md) to make sure it's up-to-date. On AWS, you can [launch the REMnux AMI](run-remnux-on-aws.md) instead.

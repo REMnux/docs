@@ -1,5 +1,5 @@
 ---
-description: Analyze Documents
+description: Tools on REMnux for examining PDF files, including pdf-parser.py, pdfid.py, peepdf-3, and qpdf, with notes on what each one does.
 ---
 
 # PDF

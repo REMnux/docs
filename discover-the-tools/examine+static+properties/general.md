@@ -1,5 +1,5 @@
 ---
-description: Examine Static Properties
+description: Tools on REMnux for identifying file types and examining suspicious files, including TrID, Detect-It-Easy, ExifTool, and YARA rules.
 ---
 
 # General

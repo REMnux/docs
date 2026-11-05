@@ -1,5 +1,5 @@
 ---
-description: Analyze Documents
+description: Tesseract OCR and base64dump.py on REMnux for extracting text from document images and decoding Base64 strings found in documents.
 ---
 
 # General

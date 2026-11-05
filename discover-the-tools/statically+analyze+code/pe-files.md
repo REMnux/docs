@@ -1,5 +1,5 @@
 ---
-description: Statically Analyze Code
+description: Tools on REMnux for identifying capabilities in Windows PE code and emulating it, including capa, Speakeasy, binee, and Malchive.
 ---
 
 # PE Files

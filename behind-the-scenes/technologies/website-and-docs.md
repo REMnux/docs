@@ -1,3 +1,7 @@
+---
+description: Hugo and GitHub Pages generate and host the REMnux website, and GitBook publishes this documentation site from the REMnux/docs repository on GitHub.
+---
+
 # Website and Docs
 
 Several technologies work together to generate and host the REMnux website and this documentation. Thank you to the people and companies behind these technologies for providing them as free resources to help make REMnux possible!

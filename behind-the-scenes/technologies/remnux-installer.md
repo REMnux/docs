@@ -1,3 +1,7 @@
+---
+description: The REMnux installer runs Cast to retrieve and validate Salt state files, offers several installation modes, and installs or updates the REMnux distro.
+---
+
 # REMnux Installer
 
 The REMnux installer is a wrapper around [Cast](https://github.com/ekristen/cast) that provides a familiar interface for installing and upgrading the REMnux distro. Once installed, the tool is named `remnux` and resides in `/usr/local/bin`. You can examine its source code in the [REMnux/distro](https://github.com/REMnux/distro) repository on GitHub.

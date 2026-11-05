@@ -1,3 +1,7 @@
+---
+description: Tips for configuring REMnux, including the keyboard layout, text scaling, file transfers, the port 53 listener, and combining it with SIFT Workstation.
+---
+
 # REMnux Configuration Tips
 
 ## Changing the Keyboard Layout <a href="#keyboard-layout-change" id="keyboard-layout-change"></a>

@@ -1,5 +1,5 @@
 ---
-description: Analyze Documents
+description: Tools on REMnux for analyzing Microsoft Office files and their macros, including oletools, oledump.py, XLMMacroDeobfuscator, and msoffcrypto-tool.
 ---
 
 # Microsoft Office

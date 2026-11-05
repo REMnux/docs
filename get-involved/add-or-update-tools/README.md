@@ -1,3 +1,7 @@
+---
+description: How to add a new tool to REMnux or fix an existing one by contributing a Salt state file, a Debian package, or a Dockerfile.
+---
+
 # Add or Update Tools
 
 One way to contribute to REMnux is to add or update the tools that are a part of the distro. To add a new tool:

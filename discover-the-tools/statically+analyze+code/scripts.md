@@ -1,3 +1,7 @@
+---
+description: Tools on REMnux for decoding malicious scripts, including JS Beautifier, decode-vbe.py, AutoIt-Ripper, and GootLoaderAutoJsDecode.py.
+---
+
 # Scripts
 
 ## JS Beautifier

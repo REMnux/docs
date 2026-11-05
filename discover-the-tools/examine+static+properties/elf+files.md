@@ -1,5 +1,5 @@
 ---
-description: Examine Static Properties
+description: The pyelftools Python library on REMnux for parsing Linux ELF files and their DWARF debugging information without running them.
 ---
 
 # ELF Files

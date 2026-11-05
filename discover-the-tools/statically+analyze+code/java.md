@@ -1,5 +1,5 @@
 ---
-description: Statically Analyze Code
+description: Java decompilers and utilities on REMnux for analyzing malicious Java code, including CFR, JD-GUI, Procyon, and Java IDX Parser.
 ---
 
 # Java

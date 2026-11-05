@@ -1,5 +1,5 @@
 ---
-description: Examine Static Properties
+description: Tools on REMnux for examining the static properties of Windows PE files, including Manalyze, pefile, PE Tree, and pecheck.py.
 ---
 
 # PE Files

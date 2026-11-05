@@ -1,9 +1,13 @@
+---
+description: Steps to write a Salt state file for a new REMnux tool, from cloning REMnux/salt-states and testing in Docker to opening a pull request.
+---
+
 # Contribute a Salt State File
 
 If there's a malware analysis tool you'd like to see as part of the REMnux distro, consider creating the Salt State file that would allow the tool to be included. The following steps explain how you can build such a file.
 
 {% hint style="info" %}
-Before starting this work, consider [reaching out to Lenny Zeltser](https://zeltser.com/contact) to confirm that it makes sense to include the tool as part of REMnux. Also, become familiar with the way REMnux uses [Salt Stack](../../behind-the-scenes/technologies/saltstack-management.md) to manage the installation and configuration of tools.
+Before starting this work, consider [reaching out to Lenny Zeltser](https://zeltser.com/about) to confirm that it makes sense to include the tool as part of REMnux. Also, become familiar with the way REMnux uses [Salt Stack](../../behind-the-scenes/technologies/saltstack-management.md) to manage the installation and configuration of tools.
 {% endhint %}
 
 ## 1. Install Git and Docker
@@ -87,4 +91,4 @@ Add a reference to your new State File in the `init.sls` file in the same direct
 
 ## 7. Create a Pull Request
 
-Once you have a working, tested Salt State file in the local copy of the REMnux/salt-states repository, [create a GitHub pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) for that repo, so your file may be considered for inclusion in the REMnux distro. If the pull request isn't working, consider submitting the file to Lenny Zeltser [by email](https://zeltser.com/contact).
+Once you have a working, tested Salt State file in the local copy of the REMnux/salt-states repository, [create a GitHub pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) for that repo, so your file may be considered for inclusion in the REMnux distro. If the pull request isn't working, consider submitting the file to Lenny Zeltser [by email](https://zeltser.com/about).

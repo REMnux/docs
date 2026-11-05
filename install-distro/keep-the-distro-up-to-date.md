@@ -1,3 +1,7 @@
+---
+description: Keep REMnux current by running the remnux install command, which updates the tools and the OS, and use remnux results to diagnose update errors.
+---
+
 # Keep the Distro Up to Date
 
 ## Upgrading and Updating the REMnux Distro <a href="#upgrading-updating-remnux" id="upgrading-updating-remnux"></a>

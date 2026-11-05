@@ -1,5 +1,5 @@
 ---
-description: Analyze Documents
+description: Tools on REMnux for parsing email messages and extracting their attachments, including msg-extractor, msgconvert, mail-parser, and emldump.py.
 ---
 
 # Email Messages

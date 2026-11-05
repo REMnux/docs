@@ -1,5 +1,5 @@
 ---
-description: Dynamically Reverse-Engineer Code
+description: Tools on REMnux for running and deobfuscating malicious JavaScript and PowerShell, including box-js, SpiderMonkey, Webcrack, and PowerShell Core.
 ---
 
 # Scripts

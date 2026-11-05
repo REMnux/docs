@@ -1,3 +1,7 @@
+---
+description: SaltStack installs many REMnux tools from Debian packages, including custom ones in the REMnux Launchpad repository, and uses other methods for the rest.
+---
+
 # Debian Packages
 
 A common way of installing software on Linux distributions derived from [Debian](https://www.debian.org), including [Ubuntu](https://ubuntu.com), is to use the [Debian packaging format](https://help.ubuntu.com/community/SoftwarePackagingFormats#Debian_packages_.28.deb.29). Since REMnux is based on Ubuntu, it relies heavily on this format. As a result, many of the tools that SaltStack installs on REMnux are managed using the standard Ubuntu package management system called APT behind the scenes.

@@ -1,5 +1,5 @@
 ---
-description: Explore Network Interactions
+description: Tools on REMnux for connecting to remote hosts and URLs during malware analysis, including thug, cURL, GNU Wget, netcat, and Tor.
 ---
 
 # Connecting

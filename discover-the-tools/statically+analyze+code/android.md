@@ -1,5 +1,5 @@
 ---
-description: Statically Analyze Code
+description: Tools on REMnux for decompiling and analyzing Android apps, including JADX, apktool, androguard, and APKiD.
 ---
 
 # Android

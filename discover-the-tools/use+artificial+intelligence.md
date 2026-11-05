@@ -1,5 +1,5 @@
 ---
-description: Discover the Tools
+description: AI tools on REMnux for malware analysis, including the OpenCode assistant, the REMnux MCP server, GhidrAssistMCP, and r2mcp for radare2.
 ---
 
 # Use Artificial Intelligence

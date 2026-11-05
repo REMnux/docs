@@ -1,3 +1,7 @@
+---
+description: SaltStack uses state files to install and configure each REMnux tool, with sample state files for an Ubuntu package, a pip package, and a tool's settings.
+---
+
 # SaltStack Management
 
 The REMnux distro uses [SaltStack](https://saltproject.io) to automate the installation and configuration of the tools that comprise the distro. This is accomplished using [Salt state files](https://docs.saltproject.io/en/latest/topics/tutorials/starting_states.html), each one describing the steps necessary to set up the software component. These files are stored in [the REMnux/salt-states repository on Github](https://github.com/REMnux/salt-states), and are available for your review. Read on to learn how REMnux uses these State Files to manage the configuration of a REMnux system.

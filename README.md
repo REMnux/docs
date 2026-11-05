@@ -1,5 +1,5 @@
 ---
-description: REMnux Documentation
+description: Documentation for REMnux, a free Linux toolkit for malware analysis, with steps to install the distro, run tools in containers, and work with AI agents.
 ---
 
 # REMnux: A Linux Toolkit for Malware Analysis

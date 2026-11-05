@@ -1,3 +1,7 @@
+---
+description: Run the REMnux distro as a Docker container on amd64 or arm64, open a shell or connect over SSH, and check which tools are missing from the image.
+---
+
 # Run REMnux as a Container
 
 You can run the REMnux distro as a [Docker](https://www.docker.com) container by using a prebuilt image, hosted in [the REMnux repository on Docker Hub](https://hub.docker.com/repository/docker/remnux/remnux-distro).

@@ -1,5 +1,5 @@
 ---
-description: Explore Network Interactions
+description: Tools on REMnux for capturing and examining malware network traffic, including Wireshark, tcpdump, mitmproxy, and Network Miner.
 ---
 
 # Monitoring

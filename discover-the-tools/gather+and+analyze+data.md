@@ -1,5 +1,5 @@
 ---
-description: Discover the Tools
+description: Tools on REMnux for gathering and analyzing threat data, including YARA, malwoverview, the VirusTotal search tools, and ioc_parser.
 ---
 
 # Gather and Analyze Data

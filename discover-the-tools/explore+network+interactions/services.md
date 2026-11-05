@@ -1,5 +1,5 @@
 ---
-description: Explore Network Interactions
+description: Tools on REMnux for emulating the network services that malware contacts, including INetSim, FakeNet-NG, fakedns, and fakemail.
 ---
 
 # Services

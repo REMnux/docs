@@ -1,3 +1,7 @@
+---
+description: Steps for installing SaltStack and running it directly to apply REMnux state file bundles, such as addon.sls and cloud.sls, without the REMnux installer.
+---
+
 # State Files Without the REMnux Installer
 
 The best way to install, upgrade, or update your REMnux system is usually to use the [REMnux installer](remnux-installer.md). However, sometimes you might want to invoke the underlying Salt state files directly, perhaps when experimenting with REMnux or when getting around some deficiency of the REMnux installer.

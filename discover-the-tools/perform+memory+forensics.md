@@ -1,5 +1,5 @@
 ---
-description: Discover the Tools
+description: Tools on REMnux for analyzing memory images, including Volatility Framework, bulk_extractor, and AESKeyFinder and RSAKeyFinder for recovering keys.
 ---
 
 # Perform Memory Forensics
