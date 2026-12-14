@@ -160,7 +160,7 @@ The REMnux virtual appliance ships in "dedicated" installation mode, which autom
 2. If the file `/etc/remnux-config` exists from an older REMnux installer, delete it. Otherwise, the installer will keep using the mode listed in that file when you later update REMnux.
 3. Switch to the `cloud` installation mode by running `sudo remnux install --mode=cloud`. The installer will save this mode and apply it when you later update REMnux, so SSH will stay enabled. Connect the system to the internet first, because this command will also update the distro.
 4. Create any missing SSH host keys by running `sudo ssh-keygen -A`. Then enable and start the SSH daemon with `sudo systemctl enable --now ssh`.
-5. Strengthen the SSH authentication method according to your requirements and risk tolerance.
+5. Strengthen the SSH authentication method according to your requirements and risk tolerance. To turn off password logins by setting `PasswordAuthentication no` in `/etc/ssh/sshd_config`, first run `sudo rm -f /etc/ssh/sshd_config.d/50-cloud-init.conf /etc/ssh/sshd_config.d/60-cloudimg-settings.conf`. The current appliance includes these files. sshd reads them before `sshd_config` and keeps the first value it finds.
 6. Reboot your REMnux system.
 
 ### KVM/QEMU
