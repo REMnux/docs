@@ -156,11 +156,12 @@ You can run REMnux in a cloud environment by importing the virtual appliance int
 
 The REMnux virtual appliance ships in "dedicated" installation mode, which automatically turns off the SSH daemon. This configuration is generally desirable when running REMnux in a local lab. If you're deploying the virtual appliance in a cloud environment, you might need to keep SSH enabled to remotely access your REMnux system. In that case:
 
-1. If the file `/etc/remnux-config` exists from an older REMnux installer, delete it. Otherwise, the installer will keep using the mode listed in that file when you later update REMnux.
-2. Switch to the `cloud` installation mode by running `sudo remnux install --mode=cloud`. The installer will save this mode and apply it when you later update REMnux, so SSH will stay enabled. Connect the system to the internet first, because this command will also update the distro.
-3. Create any missing SSH host keys by running `sudo ssh-keygen -A`. Then enable and start the SSH daemon with `sudo systemctl enable --now ssh`.
-4. Change the default user's password and otherwise strengthen the SSH authentication method according to your requirements and risk tolerance.
-5. Reboot your REMnux system.
+1. Change the default user's password by running `passwd`. The `remnux` account can run `sudo` without a password, so anyone who logs in with the published default credentials gets root access. Do this before you turn on SSH.
+2. If the file `/etc/remnux-config` exists from an older REMnux installer, delete it. Otherwise, the installer will keep using the mode listed in that file when you later update REMnux.
+3. Switch to the `cloud` installation mode by running `sudo remnux install --mode=cloud`. The installer will save this mode and apply it when you later update REMnux, so SSH will stay enabled. Connect the system to the internet first, because this command will also update the distro.
+4. Create any missing SSH host keys by running `sudo ssh-keygen -A`. Then enable and start the SSH daemon with `sudo systemctl enable --now ssh`.
+5. Strengthen the SSH authentication method according to your requirements and risk tolerance.
+6. Reboot your REMnux system.
 
 ### KVM/QEMU
 
