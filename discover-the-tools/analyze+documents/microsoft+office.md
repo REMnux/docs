@@ -8,7 +8,7 @@ description: Tools on REMnux for analyzing Microsoft Office files and their macr
 
 Analyze OLE2 Structured Storage files.
 
-**Website**: [https://www.mitec.cz/ssv.html](https://www.mitec.cz/ssv.html)\
+**Website**: [https://www.mitec.cz/mssv.html](https://www.mitec.cz/mssv.html)\
 **Author**: Michal Mutl\
 **License**: Free to use for private, educational and non-commercial purposes.\
 **Available on**: Intel/AMD (amd64) only\
